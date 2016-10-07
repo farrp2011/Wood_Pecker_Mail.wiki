@@ -1,8 +1,10 @@
 The Morse Code Writer has 4 main methods that make it work; 
+
     buildStrings(Telegraph obj)
     mouseDown(Telegraph obj)
     mouseUp(Telegraph obj)
     output(Telegraph obj, "Morse Symbol", "Latin Letter");
+
 There is a 5th one but it just gets the time which is still very important.
 
 The buildStrings needs to be put into motion by something normally a <body onload="some_function()">. But on call it once per object.  The buildStrings will call its self after at intervals of the _dit (160 milsec).
